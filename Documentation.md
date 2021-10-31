@@ -4,5 +4,5 @@ This is the official documentation of the project in order to know what you need
 ## Exe file
 For the creation of the exe file execute the next command in windows only:
 ```
-pyinstaller --noconfirm --windowed --icon "./assets/qrIma.ico" --name "QRCode" --add-data "./assets;." "./tkqrcode.py"
+pyinstaller --noconfirm --onefile --windowed --icon "./assets/qrIma.ico" --name "QRCode" --add-data "./assets;." "./tkqrcode.py"
 ```
